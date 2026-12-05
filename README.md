@@ -19,7 +19,7 @@ You need Vencord built from source ([guide](https://docs.vencord.dev/installing/
 
 ```powershell
 cd src/userplugins
-git clone https://github.com/YOUR_USERNAME/vencord-saved-texts savedTexts
+git clone https://github.com/horror69dev/saved-texts savedTexts
 cd ../..
 pnpm build
 pnpm inject
